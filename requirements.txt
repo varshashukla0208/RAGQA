@@ -1,0 +1,13 @@
+llama-index==0.12.40
+llama-index-llms-ollama==0.5.6
+llama-index-embeddings-huggingface==0.5.5
+llama-index-vector-stores-qdrant==0.6.1
+qdrant-client==1.14.3
+sentence-transformers==4.1.0
+pymupdf==1.25.5
+streamlit==1.45.1
+python-dotenv==1.1.0
+pandas==2.2.3
+datasets==3.6.0
+ragas==0.2.15
+bert-score==0.3.13

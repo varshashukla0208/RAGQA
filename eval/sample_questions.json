@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What chunk size and overlap are used by default during document ingestion?",
+    "ground_truth": "Documents are split using SentenceSplitter with a default chunk size of 512 tokens and a 50-token overlap.",
+    "expected_keywords": ["512", "50", "SentenceSplitter"]
+  },
+  {
+    "question": "How does the ingestion pipeline prevent duplicate vectors in Qdrant?",
+    "ground_truth": "Each source file is hashed with SHA-256 so repeated ingestion runs remain idempotent and skip already-indexed files.",
+    "expected_keywords": ["SHA-256", "idempotent", "duplicate"]
+  },
+  {
+    "question": "Which embedding model and vector dimension are used in the pipeline?",
+    "ground_truth": "The pipeline uses BAAI/bge-small-en-v1.5, which produces 384-dimensional dense vectors.",
+    "expected_keywords": ["bge-small-en-v1.5", "384"]
+  },
+  {
+    "question": "How does the system mitigate LLM hallucinations when context is insufficient?",
+    "ground_truth": "A strict grounding system prompt instructs the Ollama LLM to answer strictly from retrieved snippets and state when information is insufficient.",
+    "expected_keywords": ["strict", "retrieved", "insufficient"]
+  },
+  {
+    "question": "Which metrics are recommended for evaluating retrieval and end-to-end RAG quality?",
+    "ground_truth": "Retrieval is evaluated with Context Recall@K and Mean Reciprocal Rank (MRR@K), while generation is evaluated using RAGAS Faithfulness, Answer Relevancy, and Context Precision.",
+    "expected_keywords": ["Context Recall", "MRR", "Faithfulness"]
+  }
+]

@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# User/copyrighted PDFs (keep folder structure & open sample_docs)
+pdfs/*.pdf
+!pdfs/.gitkeep
+
+# Local Qdrant storage & evaluation outputs
+qdrant_storage/
+eval/results/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
